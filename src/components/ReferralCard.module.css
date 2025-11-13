@@ -1,0 +1,120 @@
+.container {
+    padding: 40px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.CardReferral {
+    color: #FFF;
+    background: radial-gradient(100% 151.93% at 100% 0%, rgba(215, 187, 149, 0.8) 25%, rgba(184, 133, 86, 0.8) 85%), #CBA882;
+    box-shadow: 0px 0px 0px 1px #0000001A inset;
+    position: relative;
+    border-radius: 8px;
+}
+
+.CardReferralContent {
+    display: flex;
+    padding: 24px;
+    padding-top: 220px; /* Space for Spline animation */
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+    width: 100%;
+}
+
+.CardReferralSpline {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    will-change: transform;
+    width: 100%;
+    max-width: 400px;
+    height: 200px;
+    z-index: 4;
+    pointer-events: none;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: visible;
+}
+
+.CardReferralSpline > * {
+    width: 100%;
+    height: 100%;
+    max-width: 400px;
+    flex-shrink: 0;
+    background: transparent !important;
+}
+
+.CardReferralSpline canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+    background: transparent !important;
+}
+
+.CardReferralHead {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+}
+
+.CardReferralEyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.12em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.CardReferralTitle {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+    line-height: 2.25rem;
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+.CardReferralButton {
+    width: 100%;
+    padding: 12px 24px;
+    background: #FFF;
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.CardReferralButton:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .CardReferralContent {
+        padding-top: 180px; /* Less space for Spline on mobile */
+    }
+    
+    .CardReferralSpline {
+        height: 160px;
+        max-width: 100%;
+    }
+}
+
